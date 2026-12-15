@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="img/yulia-profile.webp">
 <link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body id="top">
 
@@ -53,42 +53,60 @@
   </div>
 </header>
 
-<!-- HERO: ОФОРМЛЕНИЕ И ТЕКСТ КАК НА ЛИСТОВКЕ -->
-<section class="flyer-hero" id="delo">
-  <div class="wrap">
-    <div class="flyer-top">
-      <div class="flyer-rubric">Предновогодний<br>интенсив</div>
-      <div class="flyer-date">
-        <strong>25</strong>
-        <span>декабря</span>
-      </div>
-    </div>
-
-    <div class="flyer-stage">
-      <div class="flyer-left">
-        <h1 class="flyer-question">Как выбрать, чего я <span class="hl">истинно хочу</span>, прежде чем сделать из этого цель на год?</h1>
-
-        <div class="flyer-plaque-wrap">
-          <div class="flyer-plaque-main">ДЕЛО<br><span class="num-prefix">№</span>2027</div>
-          <div class="flyer-plaque-sub">Искусство распознавать своё</div>
+<!-- HERO: ИДЕНТИЧЕН МАКЕТУ ВИЗИТКИ -->
+<section class="card-hero" id="delo">
+  <div class="card-top-band">
+    <div class="wrap">
+      <div class="card-head">
+        <div class="card-rubric">Предновогодний<br>интенсив</div>
+        <div class="card-date">
+          <strong>25</strong>
+          <span>декабря</span>
         </div>
       </div>
 
-      <div class="flyer-right">
-        <img src="img/yulia-profile.webp" width="785" height="1112" alt="Юлия Васильева – Предновогодний интенсив ДЕЛО № 2027">
+      <div class="card-stage">
+        <div class="card-left">
+          <h1 class="card-q">
+            Как выбрать, чего я<br>
+            <span class="hl">истинно хочу,</span><br>
+            прежде чем сделать<br>
+            из этого цель на год?
+          </h1>
+
+          <div class="card-plaque-box">
+            <div class="card-plaque-bg">ДЕЛО<br><span class="num-prefix">№</span>2027</div>
+            <div class="card-plaque-ribbon">Искусство распознавать своё</div>
+          </div>
+        </div>
+
+        <div class="card-right">
+          <img src="img/yulia-profile.webp" width="785" height="1112" alt="Юлия Васильева – Предновогодний интенсив ДЕЛО № 2027">
+        </div>
       </div>
     </div>
+  </div>
 
-    <div class="flyer-bottom">
-      <div>
-        <p class="flyer-desc">Предновогодний интенсив о природе желаний и целей, личных амбициях и проектировании будущего. О том, как различать собственные и заимствованные желания, обнаруживать ещё не реализованные возможности и спроектировать следующий год в соответствии со своей природой и потенциалом.</p>
-        <p class="flyer-accent-line">Для тех, кто хочет легко и радостно добиться максимального результата, напитаться энергией и точно принимать решения.</p>
-      </div>
+  <div class="card-bottom-band">
+    <div class="wrap">
+      <div class="card-cols">
+        <div>
+          <p class="card-text-main">Предновогодний интенсив о природе желаний и целей, личных амбициях и проектировании будущего. О том, как различать собственные и заимствованные желания, обнаруживать ещё не реализованные возможности и спроектировать следующий год в соответствии со своей природой и потенциалом.</p>
+          <p class="card-text-accent">Для тех, кто хочет легко и радостно добиться максимального результата, напитаться энергией и точно принимать решения.</p>
+        </div>
 
-      <div class="flyer-cta-col">
-        <div class="flyer-cta-btns">
-          <a href="#topics" class="btn btn-outline">Программа</a>
-          <a href="#prices" class="btn btn-red">Билеты</a>
+        <div class="card-vsep" aria-hidden="true"></div>
+
+        <div class="card-right-col">
+          <div class="card-author-line">
+            <strong>Юлия Васильева</strong>
+            <span>Предприниматель, стратег-наставник, спикер, исследователь личности в бизнесе</span>
+          </div>
+
+          <div class="card-btns">
+            <a href="#topics" class="btn btn-outline">Программа</a>
+            <a href="#prices" class="btn btn-red">Билеты</a>
+          </div>
         </div>
       </div>
     </div>
@@ -396,6 +414,54 @@
         <p class="exp-quote">«Открылись глаза на всё совсем по-другому. Всё, что где-то подсознательно чувствовала, обрело чёткое осознание. Этот формат стал началом перемен и точкой отсчёта с чистого листа – а ещё помог познакомиться с нужными людьми. Спасибо тебе огромное!»</p>
       </article>
     </div>
+
+    <div class="rev-subhead-bar rv">
+      <div class="rev-subhead">Сообщения от участников</div>
+      <div class="car-controls">
+        <button class="car-btn" id="car-prev" type="button" aria-label="Предыдущий отзыв">←</button>
+        <span class="car-count" id="car-count">1 / 6</span>
+        <button class="car-btn" id="car-next" type="button" aria-label="Следующий отзыв">→</button>
+      </div>
+    </div>
+
+    <div class="shot-track rv" id="shot-track">
+      <article class="shot-slide">
+        <div class="r-top"><span class="r-badge">Бизнес и чек</span></div>
+        <div class="r-shot"><img src="img/reviews/rev-1.webp" width="395" height="165" alt="Отзыв: выставила КП на сумму выше среднего чека" loading="lazy"></div>
+        <div class="r-foot">Участница личной работы</div>
+      </article>
+
+      <article class="shot-slide dark-r">
+        <div class="r-top"><span class="r-badge">Скорость перемен · 2 месяца</span></div>
+        <div class="r-shot"><img src="img/reviews/rev-2.webp" width="884" height="734" alt="Отзыв: всё решается сразу, по импульсу" loading="lazy"></div>
+        <div class="r-foot">После 2 месяцев работы</div>
+      </article>
+
+      <article class="shot-slide">
+        <div class="r-top"><span class="r-badge">Точка сдвига</span></div>
+        <div class="r-shot"><img src="img/reviews/rev-3.webp" width="846" height="317" alt="Отзыв: всё решилось раньше, чем предполагалось" loading="lazy"></div>
+        <div class="r-foot">Личная работа</div>
+      </article>
+
+      <article class="shot-slide">
+        <div class="r-top"><span class="r-badge">Состояние и ресурс</span></div>
+        <div class="r-shot"><img src="img/reviews/rev-4.webp" width="379" height="191" alt="Отзыв: уровень стресса на показателе отлично" loading="lazy"></div>
+        <div class="r-foot">Обратная связь в процессе работы</div>
+      </article>
+
+      <article class="shot-slide">
+        <div class="r-top"><span class="r-badge">Выбор себя</span></div>
+        <div class="r-shot"><img src="img/reviews/rev-5.webp" width="399" height="248" alt="Отзыв: возвращаться к себе и выбирать себя" loading="lazy"></div>
+        <div class="r-foot">Участница наставничества</div>
+      </article>
+
+      <article class="shot-slide dark-r">
+        <div class="r-top"><span class="r-badge">Точка «до и после»</span></div>
+        <div class="r-shot"><img src="img/reviews/rev-6.webp" width="397" height="304" alt="Отзыв: полагаться нужно в первую очередь на себя" loading="lazy"></div>
+        <div class="r-foot">После прохождения личной работы с Юлией</div>
+      </article>
+    </div>
+    <div class="car-dots" id="car-dots" aria-label="Переключение отзывов"></div>
   </div>
 </section>
 
@@ -580,6 +646,6 @@
   </div>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

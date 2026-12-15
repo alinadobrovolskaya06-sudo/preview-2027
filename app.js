@@ -76,4 +76,42 @@
       openTicket(btn.getAttribute('href'),btn.getAttribute('data-ticket'));
     });
   });
+
+  var track=document.getElementById('shot-track');
+  if(track){
+    var slides=Array.prototype.slice.call(track.querySelectorAll('.shot-slide'));
+    var prevBtn=document.getElementById('car-prev'),nextBtn=document.getElementById('car-next'),countEl=document.getElementById('car-count'),dotsEl=document.getElementById('car-dots');
+    var cur=0;
+    function stepSize(){return slides.length>1?(slides[1].offsetLeft-slides[0].offsetLeft):track.clientWidth}
+    function updateUI(idx){
+      cur=Math.max(0,Math.min(slides.length-1,idx));
+      if(countEl)countEl.textContent=(cur+1)+' / '+slides.length;
+      if(dotsEl)dotsEl.querySelectorAll('.car-dot').forEach(function(d,i){d.classList.toggle('active',i===cur)});
+    }
+    function goTo(idx){
+      var t=(idx+slides.length)%slides.length;
+      track.scrollTo({left:t*stepSize(),behavior:'smooth'});
+      updateUI(t);
+    }
+    if(dotsEl){
+      slides.forEach(function(_,i){
+        var b=document.createElement('button');
+        b.type='button';
+        b.className='car-dot'+(i===0?' active':'');
+        b.setAttribute('aria-label','Отзыв '+(i+1));
+        b.addEventListener('click',function(){goTo(i)});
+        dotsEl.appendChild(b);
+      });
+    }
+    if(prevBtn)prevBtn.addEventListener('click',function(){goTo(cur-1)});
+    if(nextBtn)nextBtn.addEventListener('click',function(){goTo(cur+1)});
+    var st;
+    track.addEventListener('scroll',function(){
+      clearTimeout(st);
+      st=setTimeout(function(){
+        var s=stepSize();
+        if(s>0)updateUI(Math.round(track.scrollLeft/s));
+      },70);
+    },{passive:true});
+  }
 })();
