@@ -86,9 +86,9 @@ section{position:relative;padding:clamp(54px,7vw,88px) 0}
 }
 
 /* HERO — STRICTLY LIKE THE PRINTED FLYER */
-.flyer-hero{position:relative;padding:clamp(74px,7.2vw,88px) 0 clamp(36px,4.2vw,52px);background:var(--paper);border-bottom:1px solid var(--line);overflow:clip}
+.flyer-hero{position:relative;padding:clamp(72px,6.2vw,84px) 0 clamp(28px,3.2vw,44px);background:var(--paper);border-bottom:1px solid var(--line);overflow:clip}
 .flyer-hero::before{content:"";position:absolute;left:0;right:0;top:24%;height:34%;background:rgba(20,20,24,.045);transform:skewY(-6deg);pointer-events:none}
-.flyer-top{position:relative;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:clamp(14px,2.2vw,24px)}
+.flyer-top{position:relative;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin-bottom:clamp(10px,1.4vw,18px)}
 .flyer-rubric{font-family:'Manrope',sans-serif;font-size:clamp(14px,1.5vw,18px);font-weight:500;line-height:1.18;letter-spacing:.03em;text-transform:uppercase;color:var(--red)}
 .flyer-date{border-left:2px solid var(--red);padding-left:clamp(14px,2vw,22px);text-align:center;line-height:1;flex:none}
 .flyer-date strong{display:block;font-family:'Manrope',sans-serif;font-size:clamp(32px,3.8vw,46px);font-weight:800;color:var(--ink);letter-spacing:-.02em}
@@ -96,7 +96,7 @@ section{position:relative;padding:clamp(54px,7vw,88px) 0}
 
 .flyer-stage{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(16px,3vw,36px);align-items:end}
 .flyer-left{position:relative;z-index:3}
-.flyer-question{font-family:'Manrope',sans-serif;font-size:clamp(20px,2.35vw,29px);font-weight:600;line-height:1.22;color:var(--ink);max-width:440px;margin-bottom:clamp(16px,2.4vw,26px)}
+.flyer-question{font-family:'Manrope',sans-serif;font-size:clamp(20px,2.3vw,28px);font-weight:600;line-height:1.22;color:var(--ink);max-width:440px;margin-bottom:clamp(16px,2.2vw,24px)}
 .flyer-question .hl{color:var(--red);font-weight:700}
 
 /* BURGUNDY TITLE BLOCK MATCHING THE FLYER */
@@ -106,10 +106,10 @@ section{position:relative;padding:clamp(54px,7vw,88px) 0}
 .flyer-plaque-sub{background:var(--red-deep);color:#fff;padding:10px clamp(16px,2.2vw,26px);font-family:'Manrope',sans-serif;font-weight:600;font-size:clamp(12px,1.35vw,17px);letter-spacing:.06em;text-transform:uppercase;display:inline-block;margin-left:clamp(14px,2.2vw,28px);margin-top:-2px;position:relative;z-index:2}
 
 .flyer-right{position:relative;display:flex;justify-content:center;align-items:flex-end}
-.flyer-right img{width:min(100%,380px);height:auto;filter:contrast(1.04)}
+.flyer-right img{width:min(100%,350px);max-height:390px;height:auto;object-fit:contain;object-position:bottom center;filter:contrast(1.04)}
 
 /* FLYER COPY & TWO CLICKABLE BUTTONS BELOW STAGE */
-.flyer-bottom{position:relative;z-index:2;margin-top:clamp(20px,2.5vw,28px);padding-top:clamp(18px,2.2vw,24px);border-top:1px solid var(--line);display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3.5vw,44px);align-items:end}
+.flyer-bottom{position:relative;z-index:2;margin-top:clamp(18px,2.2vw,26px);padding-top:clamp(16px,2vw,22px);border-top:1px solid var(--line);display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(20px,3.5vw,44px);align-items:end}
 .flyer-desc{font-size:clamp(15px,1.35vw,16.5px);font-weight:400;line-height:1.65;color:var(--ink)}
 .flyer-accent-line{font-size:clamp(15.5px,1.4vw,17px);font-weight:600;line-height:1.52;color:var(--red);margin-top:16px}
 .flyer-cta-col{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
